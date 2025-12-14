@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --color-highlight: #fff44f;
+  --color-text-main: #ffffff;
+  --color-bg-main: #000000;
+
+  --font-primary: var(--font-outfit);
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  font-family: var(--font-primary), sans-serif;
+  cursor: none; /* Custom cursor will be used */
+  overflow-x: hidden;
+}
+
+/* Utilities for hiding cursor on specific elements if needed */
+.no-cursor {
+  cursor: none;
+}
+
+/* Ensure accessible focus states despite custom cursor - keeping it simple for now */
+*:focus-visible {
+  outline: 2px solid var(--color-highlight);
+  outline-offset: 2px;
+}
